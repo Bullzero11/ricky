@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kanji Harian いろどり</title>
+<meta name="theme-color" content="#3E8580">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Shippori+Mincho:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="components.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="nav" id="nav" aria-label="Navigasi utama"></aside>
+  <main class="main" id="app" tabindex="-1"></main>
+</div>
+<nav class="tabbar" id="tabbar" aria-label="Navigasi utama"></nav>
+<script src="data.js"></script>
+<script src="kana.js"></script>
+<script src="grammar.js"></script>
+<script src="store.js"></script>
+<script src="quiz.js"></script>
+<script src="ui.js"></script>
+<script src="screens.js"></script>
+<script src="main.js"></script>
+<script>
+if(typeof Quiz==="undefined"||typeof Store==="undefined"){document.getElementById("app").innerHTML='<div style="max-width:480px;margin:15vh auto;padding:0 20px;font:16px/1.6 system-ui,sans-serif"><h2>File belum lengkap</h2><p>Simpan semua file dalam satu folder (index.html, 3 file .css, dan 8 file .js), lalu buka index.html. Atau ekstrak kanji-harian.zip sampai habis.</p></div>'}
+</script>
+</body>
+</html>
